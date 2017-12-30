@@ -23,4 +23,4 @@ DNS2=192.168.31.1
 
 =cat /etc/sysconfig/network-scripts=
 cat /etc/hostnane
-cat /etc/hosts=
+cat /etc/hosts
